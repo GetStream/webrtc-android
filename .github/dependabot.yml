@@ -13,6 +13,10 @@ updates:
       default-days: 4
     # Allow up to 10 open pull requests for pip dependencies
     open-pull-requests-limit: 10
+    ignore:
+      # A new major Gradle version is an upgrade to plan, so only minor and patch releases are proposed.
+      - dependency-name: "gradle-wrapper"
+        update-types: ["version-update:semver-major"]
 
   - package-ecosystem: github-actions
     directory: /
