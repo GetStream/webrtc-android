@@ -57,11 +57,9 @@ jobs:
           java-version: 17
       # The runtime classpaths of the published modules, as Gradle resolves them for the release.
       - name: Generate the SBOM
-        env:
-          TAG: ${{ github.event.release.tag_name }}
-        run: |
-          ./gradlew cyclonedxBom --init-script .github/sbom.init.gradle.kts --no-configuration-cache
-          mv build/reports/cyclonedx/bom.json "webrtc-android-$TAG.cdx.json"
+        uses: GetStream/stream-build-conventions-android/.github/actions/generate-sbom@dc26e4efde4a054b08e2a72762ec9a647a60b112 # develop: generate-sbom, after v1.8.0
+        with:
+          output: webrtc-android-${{ github.event.release.tag_name }}.cdx.json
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: sbom
