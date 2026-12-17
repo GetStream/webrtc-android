@@ -11,8 +11,9 @@ updates:
       interval: "daily"
     cooldown:
       default-days: 4
-    # Allow up to 10 open pull requests for pip dependencies
-    open-pull-requests-limit: 10
+    # This library is no longer released: the Stream SDKs use stream-video-android-webrtc instead.
+    # 0 turns off Gradle version updates. It does not affect security updates, which have their own limit.
+    open-pull-requests-limit: 0
     ignore:
       # A new major Gradle version is an upgrade to plan, so only minor and patch releases are proposed.
       - dependency-name: "gradle-wrapper"
