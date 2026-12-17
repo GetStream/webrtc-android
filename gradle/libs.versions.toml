@@ -22,7 +22,7 @@ retrofit = "2.9.0"
 spotless = "7.0.2"
 androidxMacroBenchmark = "1.4.0-alpha07"
 androidxProfileinstaller = "1.4.1"
-androidxUiAutomator = "2.3.0"
+androidxUiAutomator = "2.4.1"
 
 [libraries]
 stream-log = { group = "io.getstream", name = "stream-log-android", version.ref = "streamLog" }
