@@ -18,7 +18,7 @@ permissions:
 
 jobs:
   dependency-review:
-    uses: GetStream/stream-build-conventions-android/.github/workflows/dependency-review.yml@17630ae6816ca01d4171872db00ae2b7bba2f35e # v1.6.0
+    uses: GetStream/stream-build-conventions-android/.github/workflows/dependency-review.yml@4d7654217ac735fff9a30822f0e6c0f510d629b5 # v1.9.0
     permissions:
       # The submission job needs it; the other two jobs of the workflow keep read access.
       contents: write
